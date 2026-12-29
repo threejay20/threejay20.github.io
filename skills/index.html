@@ -905,7 +905,7 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
           </div>
         </div>
         <p class="lede">
-          I build the CI/CD pipelines, Terraform modules and Kubernetes platforms that let teams ship faster and spend less on cloud. Before engineering, I directed a 900+ agent operation, so I design for incidents, SLAs and the people on call.
+          I build the CI/CD pipelines, Terraform modules and Kubernetes platforms that let teams ship faster and spend less on cloud. I owned about 750 cutovers in a 1,500+ account platform migration. Before engineering, I directed a 900+ agent operation, so I design for incidents, SLAs and the people on call.
         </p>
         <p class="avail" style="font-family:var(--mono);font-size:13px;color:var(--accent);margin:0 0 18px">Open to remote contracts and full-time roles · Any timezone · Contractor or employer of record</p>
         <div class="cta-row">
@@ -949,12 +949,20 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
     <p class="section-subtitle reveal">Results from my professional roles: engineering first, then the operations background behind how I run incidents.</p>
     <div class="impact-strip reveal">
       <div class="impact-cell">
-        <div class="impact-num">~25%</div>
-        <div class="impact-label"><strong>Faster release cycle</strong>CallTek · standardized Jenkins, Docker and Helm pipelines</div>
+        <div class="impact-num">1,500+</div>
+        <div class="impact-label"><strong>Accounts migrated</strong>CallTek · hospitality and residential network accounts moved off a legacy platform, which was then retired</div>
       </div>
       <div class="impact-cell">
-        <div class="impact-num">~30%</div>
-        <div class="impact-label"><strong>Less environment setup effort</strong>CallTek · reusable Terraform and Ansible modules</div>
+        <div class="impact-num">~750</div>
+        <div class="impact-label"><strong>Cutovers owned</strong>CallTek · two-year migration that finished on schedule</div>
+      </div>
+      <div class="impact-cell">
+        <div class="impact-num">50%</div>
+        <div class="impact-label"><strong>Less setup time per account</strong>CallTek · internal migration tool used daily by six engineers, two hours down to one</div>
+      </div>
+      <div class="impact-cell">
+        <div class="impact-num">~25%</div>
+        <div class="impact-label"><strong>Faster release cycle</strong>CallTek · standardized Jenkins, Docker and Helm pipelines</div>
       </div>
       <div class="impact-cell">
         <div class="impact-num">~20%</div>
@@ -962,11 +970,7 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       </div>
       <div class="impact-cell">
         <div class="impact-num">~30%</div>
-        <div class="impact-label"><strong>Fewer failed deployments</strong>Bell Media · automated release pipelines, several releases a week</div>
-      </div>
-      <div class="impact-cell">
-        <div class="impact-num">5+ hrs</div>
-        <div class="impact-label"><strong>Saved per sprint</strong>Bell Media · internal tooling that removed repetitive setup work</div>
+        <div class="impact-label"><strong>Less environment setup effort</strong>CallTek · reusable Terraform and Ansible modules</div>
       </div>
       <div class="impact-cell">
         <div class="impact-num">900+</div>
@@ -975,10 +979,6 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <div class="impact-cell">
         <div class="impact-num">+15%</div>
         <div class="impact-label"><strong>SLA attainment</strong>Bell Canada · analytics that removed tier-1 support bottlenecks</div>
-      </div>
-      <div class="impact-cell">
-        <div class="impact-num">+30%</div>
-        <div class="impact-label"><strong>Cross-sell close rate</strong>Bell Canada · training program for a 176-agent team</div>
       </div>
     </div>
   </div>
@@ -1087,15 +1087,70 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <div class="section-line"></div>
     </div>
     <h2 class="reveal">Featured Work</h2>
-    <p class="section-subtitle reveal">Personal projects, built to production patterns. They show how I build; each one says why it matters to a business.</p>
+    <p class="section-subtitle reveal">One professional case study, then personal projects built to production patterns. Each one says why it matters to a business.</p>
 
     <div class="filter-tabs reveal" id="proj-filters">
       <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="migration">Migration</button>
       <button class="filter-tab" data-filter="kubernetes">Java / Kubernetes</button>
       <button class="filter-tab" data-filter="support">Support Operations</button>
       <button class="filter-tab" data-filter="aws">AWS / Cloud</button>
       <button class="filter-tab" data-filter="azure">Azure / Cloud</button>
       <button class="filter-tab" data-filter="mlops">MLOps / AI</button>
+    </div>
+
+    <!-- Project: platform migration (professional work) -->
+    <div class="project reveal" data-tags="migration">
+      <div class="project-banner">
+        <div class="pb-bg"></div>
+        <div class="pb-grid"></div>
+        <div class="pb-glow" style="background:radial-gradient(ellipse,rgba(61,217,170,0.10) 0%,transparent 70%)"></div>
+        <div class="pb-packet"></div>
+        <div class="pb-packet p2"></div>
+        <div class="pb-packet p3"></div>
+        <div class="pb-pipeline">
+          <div class="pb-node"><div class="pb-node-box o">Legacy platform</div></div>
+          <div class="pb-arrow">&rarr;</div>
+          <div class="pb-node"><div class="pb-node-box b">Migration tool</div></div>
+          <div class="pb-arrow">&rarr;</div>
+          <div class="pb-node"><div class="pb-node-box p">Account cutover</div></div>
+          <div class="pb-arrow">&rarr;</div>
+          <div class="pb-node"><div class="pb-node-box">New platform</div></div>
+        </div>
+      </div>
+      <div class="project-top">
+        <div>
+          <span class="label-tag">CallTek · Professional work</span>
+          <div class="proj-type">// Migration + Automation + Platform Engineering</div>
+          <h3>Platform Migration Across 1,500+ Accounts</h3>
+        </div>
+      </div>
+      <p class="desc">
+        A two-year migration of 1,500+ hospitality and residential network accounts from a legacy platform
+        to a new one. It finished on schedule and let the legacy platform be retired. I owned about 750 of
+        the cutovers and built the internal tooling that made each one faster.
+      </p>
+      <div class="why-line"><strong>Why it matters to a business:</strong> the work finished on schedule, guest-facing downtime stayed inside announced maintenance windows, and the old platform could be switched off.</div>
+      <div class="project-kpis">
+        <div class="project-kpi"><div class="project-kpi-num">1,500+</div><div class="project-kpi-label">accounts migrated</div></div>
+        <div class="project-kpi"><div class="project-kpi-num">~750</div><div class="project-kpi-label">cutovers owned</div></div>
+        <div class="project-kpi"><div class="project-kpi-num">50%</div><div class="project-kpi-label">less setup time per account</div></div>
+        <div class="project-kpi"><div class="project-kpi-num">6</div><div class="project-kpi-label">engineers used the tool daily</div></div>
+      </div>
+      <ul class="project-list">
+        <li>Built an internal migration tool with Node.js, Electron, SQLite and REST APIs, cutting setup per account from two hours to one</li>
+        <li>Wrote Python tooling that automated a critical step in the first 50 multi-dwelling-unit (MDU) property migrations</li>
+        <li>Rebuilt undocumented guest authentication workflows as explicit configurations after tracing the differences between legacy settings and actual behavior</li>
+        <li>Kept guest-facing downtime within announced maintenance windows across captive portal, gateway, authentication, firewall, virtualization and switching changes</li>
+        <li>Recorded a configuration baseline in every migration ticket, so problems could be diagnosed quickly when later changes reversed completed work</li>
+      </ul>
+      <div class="project-footer">
+        <div class="stack-chips">
+          <span class="s-chip">Node.js</span><span class="s-chip">Electron</span><span class="s-chip">SQLite</span>
+          <span class="s-chip">REST APIs</span><span class="s-chip">Python</span>
+        </div>
+        <a class="link-out" href="work/platform-migration/">Read the case study <span>&rarr;</span></a>
+      </div>
     </div>
 
     <!-- Project: Spring Boot service to production -->
@@ -1572,6 +1627,10 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <span class="skill-pill cat-ai"><span class="pill-dot pd-pink"></span>Vector Search (Qdrant)</span>
       <span class="skill-pill cat-ai"><span class="pill-dot pd-pink"></span>LLM Evaluation</span>
       <span class="skill-pill cat-ai"><span class="pill-dot pd-pink"></span>Multi-agent Orchestration</span>
+      <span class="skill-pill cat-ai"><span class="pill-dot pd-pink"></span>Ollama</span>
+      <span class="skill-pill cat-ai"><span class="pill-dot pd-pink"></span>LangChain</span>
+      <span class="skill-pill cat-ai"><span class="pill-dot pd-pink"></span>MCP</span>
+      <span class="skill-pill cat-ai"><span class="pill-dot pd-pink"></span>MLflow</span>
       <!-- Cloud & Containers (green) -->
       <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>AWS EKS</span>
       <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>IAM</span>
@@ -1581,6 +1640,16 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Docker</span>
       <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Helm</span>
       <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Linux RHEL</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Microsoft Azure</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>AWS EC2</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>AWS Lambda</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>API Gateway</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Amazon S3</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>CloudFront</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Amazon ECR</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Docker Compose</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Load Balancing</span>
+      <span class="skill-pill cat-cloud"><span class="pill-dot pd-green"></span>Subnetting</span>
       <!-- IaC & Automation (blue) -->
       <span class="skill-pill cat-iac"><span class="pill-dot pd-blue"></span>Terraform</span>
       <span class="skill-pill cat-iac"><span class="pill-dot pd-blue"></span>Ansible</span>
@@ -1601,11 +1670,20 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <span class="skill-pill cat-sec"><span class="pill-dot pd-orange"></span>AWS Secrets Manager</span>
       <span class="skill-pill cat-sec"><span class="pill-dot pd-orange"></span>Parameter Store</span>
       <span class="skill-pill cat-sec"><span class="pill-dot pd-orange"></span>OIDC</span>
+      <span class="skill-pill cat-sec"><span class="pill-dot pd-orange"></span>Trivy</span>
+      <span class="skill-pill cat-sec"><span class="pill-dot pd-orange"></span>Checkov</span>
       <!-- Languages (yellow) -->
       <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>Python</span>
       <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>Bash / Shell</span>
       <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>Groovy</span>
       <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>JavaScript</span>
+      <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>Node.js</span>
+      <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>Java (Spring Boot)</span>
+      <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>Maven</span>
+      <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>SQL</span>
+      <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>PostgreSQL</span>
+      <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>DynamoDB</span>
+      <span class="skill-pill cat-lang"><span class="pill-dot pd-yellow"></span>SQLite</span>
     </div>
 
     <div class="skills-legend reveal">
@@ -1615,7 +1693,7 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <div class="legend-item"><span class="pill-dot pd-blue" style="width:8px;height:8px;border-radius:50%;display:inline-block"></span>IaC &amp; Orchestration</div>
       <div class="legend-item"><span class="pill-dot pd-purple" style="width:8px;height:8px;border-radius:50%;display:inline-block"></span>Observability</div>
       <div class="legend-item"><span class="pill-dot pd-orange" style="width:8px;height:8px;border-radius:50%;display:inline-block"></span>Security</div>
-      <div class="legend-item"><span class="pill-dot pd-yellow" style="width:8px;height:8px;border-radius:50%;display:inline-block"></span>Languages</div>
+      <div class="legend-item"><span class="pill-dot pd-yellow" style="width:8px;height:8px;border-radius:50%;display:inline-block"></span>Languages &amp; Data</div>
     </div>
   </div>
 </section>
