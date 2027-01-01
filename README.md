@@ -10,7 +10,7 @@ Personal site of Justin Johnson: support operations automation and cloud enginee
 | --- | --- |
 | `index.html` | Portfolio: impact, an operations case study, career timeline, personal projects, skills and credentials |
 | `work/platform-migration/index.html` | Professional case study: the 1,500+ account platform migration at CallTek |
-| `consulting/index.html` | Work with me: the support operations diagnostic, operations improvement sprint and ongoing optimisation |
+| `consulting/index.html` | Work with me: DevOps, cloud and IT consulting, plus the support operations diagnostic, sprint and ongoing optimisation |
 | `og-image.png` | 1200 x 630 preview image used when the site is shared on LinkedIn and other platforms |
 
 ## How it is built
