@@ -1087,7 +1087,7 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <div class="section-line"></div>
     </div>
     <h2 class="reveal">Featured Work</h2>
-    <p class="section-subtitle reveal">One professional case study, then personal projects built to production patterns. Each one says why it matters to a business.</p>
+    <p class="section-subtitle reveal">My flagship platform project, then a professional case study and more personal projects. Each one says why it matters to a business.</p>
 
     <div class="filter-tabs reveal" id="proj-filters">
       <button class="filter-tab active" data-filter="all">All</button>
@@ -1097,6 +1097,66 @@ nav ul li:has(.nav-cta),nav ul li:has(.nav-cmd){display:none!important}
       <button class="filter-tab" data-filter="aws">AWS / Cloud</button>
       <button class="filter-tab" data-filter="azure">Azure / Cloud</button>
       <button class="filter-tab" data-filter="mlops">MLOps / AI</button>
+    </div>
+
+    <!-- Project: Zero Production -->
+    <div class="project reveal" data-tags="kubernetes aws">
+      <div class="project-banner">
+        <div class="pb-bg"></div>
+        <div class="pb-grid"></div>
+        <div class="pb-glow" style="background:radial-gradient(ellipse,rgba(61,217,170,0.10) 0%,transparent 70%)"></div>
+        <div class="pb-packet"></div>
+        <div class="pb-packet p2"></div>
+        <div class="pb-packet p3"></div>
+        <div class="pb-pipeline">
+          <div class="pb-node"><div class="pb-node-box">Git</div></div>
+          <div class="pb-arrow">&rarr;</div>
+          <div class="pb-node"><div class="pb-node-box b">GH Actions</div></div>
+          <div class="pb-arrow">&rarr;</div>
+          <div class="pb-node"><div class="pb-node-box o">Argo CD</div></div>
+          <div class="pb-arrow">&rarr;</div>
+          <div class="pb-node"><div class="pb-node-box p">Kubernetes</div></div>
+          <div class="pb-arrow">&rarr;</div>
+          <div class="pb-node"><div class="pb-node-box g">Prometheus</div></div>
+        </div>
+      </div>
+      <div class="project-top">
+        <div>
+          <span class="label-tag">Personal project</span>
+          <div class="proj-type">// Platform Engineering + AWS Architecture</div>
+          <h3>Zero Production: a Kubernetes platform built from nothing</h3>
+        </div>
+      </div>
+      <p class="desc">
+        A working platform on a two-node Kubernetes cluster at home, with a matching AWS architecture written in Terraform.
+        I break it on purpose, measure what happens, and write down what each decision costs. Still in progress.
+      </p>
+      <div class="why-line"><strong>Why it matters to a business:</strong> maintenance, backups and outages are tested before they are needed, and every design choice has a cost and a reason attached.</div>
+      <div class="project-kpis">
+        <div class="project-kpi"><div class="project-kpi-num">12 → 0</div><div class="project-kpi-label">failed requests in 600</div></div>
+        <div class="project-kpi"><div class="project-kpi-num">31.5m</div><div class="project-kpi-label">first restore from backup</div></div>
+        <div class="project-kpi"><div class="project-kpi-num">26</div><div class="project-kpi-label">decision records</div></div>
+        <div class="project-kpi"><div class="project-kpi-num">206</div><div class="project-kpi-label">AWS resources planned, not deployed</div></div>
+      </div>
+      <ul class="project-list">
+        <li>Argo CD applies git and reverses manual changes</li>
+        <li>Checks that load the site the way a visitor does</li>
+        <li>Cluster restored from backup, with a runbook</li>
+        <li>Two postmortems from real failures</li>
+        <li>AWS network, EKS, RDS and autoscaling in Terraform</li>
+        <li>Image scanned before it is published</li>
+      </ul>
+      <div class="project-footer">
+        <div class="stack-chips">
+          <span class="s-chip">Kubernetes</span><span class="s-chip">K3s</span><span class="s-chip">Terraform</span>
+          <span class="s-chip">AWS</span><span class="s-chip">Argo CD</span><span class="s-chip">Helm</span>
+          <span class="s-chip">Karpenter</span><span class="s-chip">Prometheus</span><span class="s-chip">PostgreSQL</span>
+        </div>
+        <a class="link-out" href="projects/zero-production/">Read the case study <span>&rarr;</span></a>
+        <a class="link-out" href="https://github.com/threejay20/zero-production" target="_blank" rel="noopener">
+          View on GitHub <span>→</span>
+        </a>
+      </div>
     </div>
 
     <!-- Project: platform migration (professional work) -->
